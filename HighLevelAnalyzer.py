@@ -903,9 +903,9 @@ class Hla(HighLevelAnalyzer):
             my_str = my_str + ' payLen' + str(payLen)
             crcOn = self.ba_mosi[6]
             if crcOn == 0:
-                crcStr = 'ON'
-            elif crcOn == 1:
                 crcStr = 'OFF'
+            elif crcOn == 1:
+                crcStr = 'ON'
             else:
                 crcStr = hex(crcOn)
             my_str = my_str + ' CRC_' + crcStr
